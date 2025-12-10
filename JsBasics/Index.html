@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basics</title>
+</head>
+<body>
+    <script>
+//         function showMood(mood) {
+//             if (mood === "Happy") {
+//                 console.log("Very Happy");
+//             } else if (mood === "Sad") {
+//                 console.log("Very Sad");
+//             } else {
+//                 console.log("It is valid");
+//             }
+//         }
+
+//         showMood("Happy");
+//         showMood("Sad");
+//         showMood("Anxieus");
+
+//         function saveMood(mood) {
+//             if (mood != null) {
+//                 console.log("Mood saved" +" "+ mood );
+//             } else {
+//                 console.log("No mood is selected")
+//             }
+//         }
+
+//         saveMood();
+
+//         let myMoods = [];
+
+//         function addMoods(mood) {
+//             myMoods.push(mood);
+//             console.log(myMoods);
+//         }
+//         addMoods("Anxious");
+//         addMoods("Angry");
+//         addMoods("Sad");
+//         addMoods("Happy");
+
+//         for (let i = 0; i < myMoods.length; i++) {
+//         console.log("Mood:", myMoods[i]);
+// }
+    let myMoods = [];
+
+    function addMoods(feeling,note,color,date) {
+    let mood = {
+            feeling: "Happy",
+            note: "Felt good",
+            color: "Green",
+            date: "2025-12-09"
+        }
+
+        myMoods.push(mood);
+
+        localStorage.setItem("Moods", JSON.stringify(myMoods));
+        console.log("saved:",myMoods);
+    }
+        addMoods("Happy", "Learned localStorage","Green", "2025-12-09");
+        addMoods("Calm", "Felt peaceful today","Yellow", "2025-12-10");
+    </script>
+</body>
+</html>
