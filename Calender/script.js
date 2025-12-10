@@ -5,7 +5,13 @@ for(let day = 1; day <= 30; day++) {
     dayBox.innerText = day;
 
     dayBox.addEventListener("click", function(){
-        alert("You clicked day" + day);
+        let mood =prompt("Enter today's mood");
+
+        if(mood) {
+            alert("Today's mood is: " + mood);
+        } else {
+            alert("No mood entered");
+        }
     });
 
     calender.appendChild(dayBox)
